@@ -195,7 +195,7 @@ lacks both browser and infrastructure support and offers less room for optimizat
 
 Although fine with HTML, do not close void elements, i.e. write `<br>`, not `<br />`.
 
-### <a name="3.2.1"></a>3.1.2 HTML Validity
+### <a name="3.1.2"></a>3.1.2 HTML Validity
 
 Use valid HTML where possible.
 
