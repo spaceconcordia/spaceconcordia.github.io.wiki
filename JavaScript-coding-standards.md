@@ -51,7 +51,7 @@ Avoid excessively long lines. When a statement will not fit nicely on a single l
 
 Clauses (`case, catch, default, else, finally`) are not statements and so should not be indented like statements.
 
-Tabs should always be set to 4 spaces long. Always use tabs for indentation.
+Indent by 4 spaces at a time. Don’t use tabs or mix tabs and spaces for indentation. Make sure when you use tabs, that your editor uses 4 spaces. Spaces are platform independent, unlike tabs.
 
 ## Comments
 
