@@ -1,12 +1,66 @@
 # HTML/CSS Style Guide
 **DISCLAIMER:** This document is based off [this](https://google.github.io/styleguide/htmlcssguide.html#Background) page.
 
-# 1 Background
+## Table of Contents
+- [1 Background](#1)
+- [2 General](#2)
+    - [2.1 General Style Rules](#2.1)
+        - [2.1.1 Protocol](#2.1.1)
+    - [2.2 General Formatting Rules](#2.2)
+        - [2.2.1 Indentation](#2.2.1)
+        - [2.2.2 Capitalization](#2.2.2)
+        - [2.2.3 Trailing Whitespace](#2.2.3)
+    - [2.3 General Meta Rules](#2.3)
+        - [2.3.1 Encoding](#2.3.1)
+        - [2.3.2 Comments](#2.3.2)
+        - [2.3.3 Action Items](#2.3.3)
+- [3 HTML](#3)
+    - [3.1 HTML Style Rules](#3.1)
+        - [3.1.1 Document Type](#3.1.1)
+        - [3.1.2 HTML Validity](#3.1.2)
+        - [3.1.3 Semantics](#3.1.3)
+        - [3.1.4 Multimedia Fallback](#3.1.4)
+        - [3.1.5 Separation of Concerns](#3.1.5)
+        - [3.1.6 Entity References](#3.1.6)
+        - [3.1.7 type Attributes](#3.1.7)
+    - [3.2 HTML Formatting Rules](#3.2)
+        - [3.2.1 General Formatting](#3.2.1)
+        - [3.2.2 HTML Quotation MArks](#3.2.2)
+- [4 CSS](#4)
+    - [4.1 CSS Style Rules](#4.1)
+        - [4.1.1 CSS Validity](#4.1.1)
+        - [4.1.2 ID and Class Naming](#4.1.2)
+        - [4.1.3 ID and Class Name Style](#4.1.3)
+        - [4.1.4 Type Selectors](#4.1.4)
+        - [4.1.5 Shorthand Properties](#4.1.5)
+        - [4.1.6 0 and Units](#4.1.6)
+        - [4.1.7 Leading 0s](#4.1.7)
+        - [4.1.8 Hexadecimal Notation](#4.1.8)
+        - [4.1.9 Prefixes](#4.1.9)
+        - [4.1.10 ID and Class Name Delimiters](#4.1.10)
+        - [4.1.11 Hacks](#4.1.11)
+    - [4.2 CSS Formatting Rules](#4.2)
+        - [4.2.1 Declaration Order](#4.2.1)
+        - [4.2.2 Block Content Indentation](#4.2.2)
+        - [4.2.3 Declaration Stops](#4.2.3)
+        - [4.2.4 Property Name Stops](#4.2.4)
+        - [4.2.5 Declaration Block Separation](#4.2.5)
+        - [4.2.6 Selector and Declaration Separation](#4.2.6)
+        - [4.2.7 Rule Separation](#4.2.7)
+        - [4.2.8 CSS Quotation Marks](#4.2.8)
+    - [4.3 CSS Meta Rules](#4.3)
+        - [4.3.1 Section Comments](#4.3.1)
+    - [Parting Words](#final)
+
+    
+
+
+# <a name="1"></a>1 Background
 This document defines formatting and style rules for HTML and CSS. It aims at improving collaboration, code quality, and enabling supporting infrastructure. It applies to raw, working files that use HTML and CSS. Tools are free to obfuscate, minify, and compile as long as the general code quality is maintained.
 
-# 2 General
-## 2.1 General Style Rules
-### 2.1.1 Protocol
+# <a name="2"></a>2 General 
+## <a name="2.1"></a>2.1 General Style Rules
+### <a name="2.1.1"></a>2.1.1 Protocol
 Use the HTTPS protocol for embedded resources where possible.
 
 Always use the HTTPS protocol (`https:`) for images and other media files, style sheets, and scripts, unless the respective files are not available over HTTPS.
@@ -33,8 +87,8 @@ Always use the HTTPS protocol (`https:`) for images and other media files, style
     /* Recommended */
     @import 'https://fonts.googleapis.com/css?family=Open+Sans';
 
-## 2.2 General Formatting Rules
-### 2.2.1 Indentation
+## <a name="2.2"></a>2.2 General Formatting Rules
+### <a name="2.2.1"></a>2.2.1 Indentation
 
 Indent by 4 spaces at a time. Don’t use tabs or mix tabs and spaces for indentation.
 Make sure when you use tabs, that your editor uses 4 spaces. Spaces are platform independent, unlike tabs.
@@ -52,7 +106,7 @@ Make sure when you use tabs, that your editor uses 4 spaces. Spaces are platform
         color: blue;
     }
 
-### 2.2.2 Capitalization
+### <a name="2.2.2"></a>2.2.2 Capitalization
 
 Use only lowercase.
 
@@ -75,7 +129,7 @@ CSS selectors, properties, and property values (with the exception of strings).
     /* Recommended */
     color: #e5e5e5;
 
-### 2.2.3 Trailing Whitespace
+### <a name="2.2.3"></a>2.2.3 Trailing Whitespace
 
 Remove trailing white spaces.
 
@@ -87,8 +141,8 @@ Trailing whitespaces are unnecessary and can complicate diffs.
     <!-- Recommended -->
     <p>Yes please.</p>
 
-## 2.3 General Meta Rules
-### 2.3.1 Encoding
+## <a name="2.3"></a>2.3 General Meta Rules
+### <a name="2.3.1"></a> 2.3.1 Encoding
 
 Use UTF-8 (no BOM)
 
@@ -99,7 +153,7 @@ Do not specify the encoding of style sheets as these assume UTF-8.
 
 (More on encodings and when and how to specify them can be found in [Handling character encodings in HTML and CSS](https://www.w3.org/International/tutorials/tutorial-char-enc/).)
 
-### 2.3.2 Comments
+### <a name="2.3.2"></a>2.3.2 Comments
 
 Explain code as needed, where possible.
 
@@ -107,7 +161,7 @@ Use comments to explain code: What does it cover, what purpose does it serve, wh
 
 (This item is optional as it is not deemed a realistic expectation to always demand fully documented code. Mileage may vary heavily for HTML and CSS code and depends on the project’s complexity.)
 
-### 2.3.3 Action Items
+### <a name="2.3.3"></a>2.3.3 Action Items
 Mark todos and action items with `<!-- TODO: -->`.
 
 Highlight todos by using the keyword `TODO` only, not other common formats like `@@`.
@@ -128,9 +182,9 @@ Append action items after a colon as in `TODO: action item`.
     {# TODO(john.doe): revisit centering #}
     <center>Test</center>
 
-# 3 HTML
-## 3.1 HTML Style Rules
-### 3.1.1 Document Type
+# <a name="3"></a>3 HTML
+## <a name="3.1"></a>3.1 HTML Style Rules
+### <a name="3.1.1"></a>3.1.1 Document Type
 
 Use HTML5.
 
@@ -141,7 +195,7 @@ lacks both browser and infrastructure support and offers less room for optimizat
 
 Although fine with HTML, do not close void elements, i.e. write `<br>`, not `<br />`.
 
-### 3.1.2 HTML Validity
+### <a name="3.2.1"></a>3.1.2 HTML Validity
 
 Use valid HTML where possible.
 
@@ -163,7 +217,7 @@ Using valid HTML is a measurable baseline quality attribute that contributes to 
         <title>Test</title>
     </head>
 
-### 3.1.3 Semantics
+### <a name="3.1.3"></a>3.1.3 Semantics
 
 Use HTML according to its purpose.
 
@@ -177,7 +231,7 @@ Using HTML according to its purpose is important for accessibility, reuse, and c
     <!-- Recommended -->
     <a href="recommendations/">All recommendations</a>
 
-### 3.1.4 Multimedia Fallback
+### <a name="3.1.4"></a>3.1.4 Multimedia Fallback
 
 Provide alternative contents for multimedia.
 
@@ -193,7 +247,7 @@ Providing alternative contents is important for accessibility reasons: A blind u
     <!-- Recommended -->
     <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 
-### 3.1.5 Separation of Concerns
+### <a name="3.1.5"></a>3.1.5 Separation of Concerns
 
 Separate structure from presentation from behavior.
 
@@ -236,7 +290,7 @@ Separating structure from presentation from behavior is important for maintenanc
         <p>It’s awesome!</p>
     </body>
 
-### 3.1.6 Entity References
+### <a name="3.1.6"></a>3.1.6 Entity References
 
 Do not use entity references.
 
@@ -249,7 +303,7 @@ The only exceptions apply to characters with special meaning in HTML (like `<` a
     <!-- Recommended -->
     The currency symbol for the Euro is “€”.
 
-### 3.1.7 type Attributes
+### <a name="3.1.7"></a>3.1.7 type Attributes
 
 Omit `type` attributes for style sheets and scripts.
 
@@ -268,8 +322,8 @@ Specifying type attributes in these contexts is not necessary as HTML5 implies `
     <!-- Recommended -->
     <script src="https://www.google.com/js/gweb/analytics/autotrack.js"></script>
 
-## 3.2 HTML Formatting Rules
-### 3.2.1 General Formatting
+## <a name="3.2"></a>3.2 HTML Formatting Rules
+### <a name="3.2.1"></a>3.2.1 General Formatting
 
 Use a new line for every block, list, or table element, and indent every such child element.
 
@@ -304,7 +358,7 @@ Also, indent them if they are child elements of a block, list, or table element.
         </tbody>
     </table>
 
-### 3.2.2 HTML Quotation Marks
+### <a name="3.2.2"></a>3.2.2 HTML Quotation Marks
 
 When quoting attributes values, use double quotation marks.
 
@@ -316,9 +370,9 @@ Use double (`""`) rather than single quotation marks (`''`) around attribute val
     <!-- Recommended -->
     <a class="maia-button maia-button-secondary">Sign in</a>
 
-# 4 CSS
-## 4.1 CSS Style Rules
-### 4.1.1 CSS Validity
+# <a name="4"></a>4 CSS
+## <a name="4.1"></a>4.1 CSS Style Rules
+### <a name="4.1.1"></a>4.1.1 CSS Validity
 
 Use valid CSS where possible.
 
@@ -328,7 +382,7 @@ Use tools such as the [W3C CSS validator](https://jigsaw.w3.org/css-validator/) 
 
 Using valid CSS is a measurable baseline quality attribute that allows to spot CSS code that may not have any effect and can be removed, and that ensures proper CSS usage.
 
-### 4.1.2 ID and Class Naming
+### <a name="4.1.2"></a>4.1.2 ID and Class Naming
 
 Make sure to only use IDs when the element is truly unique, else use class names for general elements that are common.
 
@@ -358,7 +412,7 @@ Using functional or generic names reduces the probability of unnecessary documen
     .aux {}
     .alt {}
 
-### 4.1.3 ID and Class Name Style
+### <a name="4.1.3"></a>4.1.3 ID and Class Name Style
 
 Use ID and class names that are as short as possible but as long as necessary.
 
@@ -374,7 +428,7 @@ Using ID and class names this way contributes to acceptable levels of understand
     #nav {}
     .author {}
 
-### 4.1.4 Type Selectors
+### <a name="4.1.4"></a>4.1.4 Type Selectors
 
 Avoid qualifying ID and class names with type selectors.
 
@@ -390,7 +444,7 @@ Avoiding unnecessary ancestor selectors is useful for [performance reasons](http
     #example {}
     .error {}
 
-### 4.1.5 Shorthand Properties
+### <a name="4.1.5"></a> 4.1.5 Shorthand Properties
 
 Use shorthand properties where possible.
 
@@ -413,7 +467,7 @@ Using shorthand properties is useful for code efficiency and understandability.
     font: 100%/1.6 palatino, georgia, serif;
     padding: 0 1em 2em;
 
-### 4.1.6 0 and Units
+### <a name="4.1.6"></a>4.1.6 0 and Units
 
 Omit unit specification after `“0”` values, unless required.
 
@@ -424,7 +478,7 @@ Do not use units after `0` values unless they are required.
     margin: 0;
     padding: 0;
 
-### 4.1.7 Leading 0s
+### <a name="4.1.7"></a>4.1.7 Leading 0s
 
 Omit leading `“0”`s in values.
 
@@ -432,7 +486,7 @@ Do not use put `0`s in front of values or lengths between -1 and 1.
 
     font-size: .8em;
 
-### 4.1.8 Hexadecimal Notation
+### <a name="4.1.8"></a>4.1.8 Hexadecimal Notation
 
 Use 3 character hexadecimal notation where possible.
 
@@ -444,7 +498,7 @@ For color values that permit it, 3 character hexadecimal notation is shorter and
     /* Recommended */
     color: #ebc;
 
-### 4.1.9 Prefixes
+### <a name="4.1.9"></a>4.1.9 Prefixes
 
 Prefix selectors with an application-specific prefix (optional).
 
@@ -455,7 +509,7 @@ Using namespaces helps preventing naming conflicts and can make maintenance easi
     .adw--help {} /* AdWords */
     #maia--note {} /* Maia */
 
-### 4.1.10 ID and Class Name Delimiters
+### <a name="4.1.10"></a>4.1.10 ID and Class Name Delimiters
 
 Separate words in class names by a hyphen, in ID names by underscore.
 
@@ -465,15 +519,15 @@ Do not concatenate words and abbreviations in selectors by any characters (inclu
     #some_unique_element {}
     .some-user-class {}
 
-### 4.1.11 Hacks
+### <a name="4.1.11"></a>4.1.11 Hacks
 
 Avoid user agent detection as well as CSS “hacks”—try a different approach first.
 
 It’s tempting to address styling differences over user agent detection or special CSS filters, workarounds, and hacks. Both approaches should be considered last resort in order to achieve and maintain an efficient and manageable code base. Put another way, giving detection and hacks a free pass will hurt projects in the long run as projects tend to take the way of least resistance. That is, allowing and making it easy to use detection and hacks means using detection and hacks more frequently — and more frequently is too frequently.
 
-## 4.2 CSS Formatting Rules
+## <a name="4.2"></a>4.2 CSS Formatting Rules
 
-### 4.2.1 Declaration Order
+### <a name="4.2.1"></a>4.2.1 Declaration Order
 
 Alphabetize declarations.
 
@@ -490,7 +544,7 @@ Ignore vendor-specific prefixes for sorting purposes. However, multiple vendor-s
     text-align: center;
     text-indent: 2em;
 
-### 4.2.2 Block Content Indentation
+### <a name="4.2.2"></a>4.2.2 Block Content Indentation
 
 Indent all block content.
 
@@ -505,7 +559,7 @@ Indent all [block content](https://www.w3.org/TR/CSS21/syndata.html#block), that
 
     }
 
-### 4.2.3 Declaration Stops
+### <a name="4.2.3"></a>4.2.3 Declaration Stops
 
 Use a semicolon after every declaration.
 
@@ -523,7 +577,7 @@ End every declaration with a semicolon for consistency and extensibility reasons
         height: 100px;
     }
 
-### 4.2.4 Property Name Stops
+### <a name="4.2.4"></a>4.2.4 Property Name Stops
 
 Use a space after a property name’s colon.
 
@@ -539,7 +593,7 @@ Always use a single space between property and value (but no space between prope
         font-weight: bold;
     }
 
-### 4.2.5 Declaration Block Separation
+### <a name="4.2.5"></a>4.2.5 Declaration Block Separation
 
 Use a space between the last selector and the declaration block.
 
@@ -563,7 +617,7 @@ The opening brace should be on the same line as the last selector in a given rul
         margin-top: 1em;
     }
 
-### 4.2.6 Selector and Declaration Separation
+### <a name="4.2.6"></a>4.2.6 Selector and Declaration Separation
 
 Separate selectors and declarations by new lines.
 
@@ -582,7 +636,7 @@ Always start a new line for each selector and declaration.
         line-height: 1.2;
     }
 
-### 4.2.7 Rule Separation
+### <a name="4.2.7"></a>4.2.7 Rule Separation
 
 Separate rules by new lines.
 
@@ -597,7 +651,7 @@ Always put a blank line (two line breaks) between rules.
         width: 50%;
     }
 
-### 4.2.8 CSS Quotation Marks
+### <a name="4.2.8"></a>4.2.8 CSS Quotation Marks
 
 Use single quotation marks for attribute selectors and property values.
 
@@ -619,8 +673,8 @@ Exception: If you do need to use the `@charset` rule, use double quotation marks
         font-family: 'open sans', arial, sans-serif;
     }
 
-## 4.3 CSS Meta Rules
-### 4.3.1 Section Comments
+## <a name="4.3"></a>4.3 CSS Meta Rules
+### <a name="4.3.1"></a>4.3.1 Section Comments
 
 Group sections by a section comment (optional).
 
@@ -638,7 +692,7 @@ If possible, group style sheet sections together by using comments. Separate sec
 
     .adw--gallery {}
 
-## Parting Words
+## <a name="final"></a>Parting Words
 
 There's a lot of work to be done on our project in terms of refactoring the code, and fixing it up according to these coding standards... that being said, when you're working on this project: _be consistent._
 
