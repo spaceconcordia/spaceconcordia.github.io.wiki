@@ -50,7 +50,7 @@
         - [4.2.8 CSS Quotation Marks](#4.2.8)
     - [4.3 CSS Meta Rules](#4.3)
         - [4.3.1 Section Comments](#4.3.1)
-    - [Parting Words](#final)
+- [Parting Words](#final)
 
     
 
