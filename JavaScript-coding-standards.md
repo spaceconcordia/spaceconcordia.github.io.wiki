@@ -1,5 +1,5 @@
 # Javascript Coding Conventions
-**DISCLAIMER:** _Heavily_ based on [this](http://javascript.crockford.com/code.html) page, although slight differences exist.
+**DISCLAIMER:** This document is based off of [this](http://javascript.crockford.com/code.html) page, with some minor differences.
 
 This is a set of coding conventions and rules for use in JavaScript programming.
 
