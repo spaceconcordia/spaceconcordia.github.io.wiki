@@ -1,5 +1,5 @@
 # HTML/CSS Style Guide
-**DISCLAIMER:** This document is based off [this](https://google.github.io/styleguide/htmlcssguide.html#Background) page.
+**DISCLAIMER:** This document is based off of [this](https://google.github.io/styleguide/htmlcssguide.html#Background) page, with some minor differences.
 
 ## Table of Contents
 - [1 Background](#1)
